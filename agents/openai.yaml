@@ -1,0 +1,4 @@
+interface:
+  display_name: "对标视频拆解与角色改编"
+  short_description: "将对标视频拆解为分镜，并按角色设定改编成可执行的AI生视频提示词"
+  default_prompt: "使用 $adapt-reference-video 拆解这条对标视频，并根据我的角色设定生成分镜脚本和视频提示词。"
